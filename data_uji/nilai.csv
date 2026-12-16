@@ -1,0 +1,13 @@
+nim,nama,mata_kuliah,nilai,grade
+2500000001,Contoh Mahasiswa,Pemrograman Python,88,A
+2500000001,Contoh Mahasiswa,Basis Data,78,B+
+2500000001,Contoh Mahasiswa,Keamanan dan Integritas Data,92,A
+2500000002,Mahasiswa B,Pemrograman Python,76,B+
+2500000002,Mahasiswa B,Basis Data,81,B+
+2500000002,Mahasiswa B,Keamanan dan Integritas Data,70,B
+2500000003,Mahasiswa C,Pemrograman Python,91,A
+2500000003,Mahasiswa C,Basis Data,85,A
+2500000003,Mahasiswa C,Keamanan dan Integritas Data,89,A
+2500000004,Mahasiswa D,Pemrograman Python,64,C
+2500000004,Mahasiswa D,Basis Data,72,B
+2500000004,Mahasiswa D,Keamanan dan Integritas Data,68,B

@@ -1,0 +1,29 @@
+SURAT PENGANTAR PENGIRIMAN TRANSKRIP NILAI
+Nomor: 001/SYN/KID/XII/2026
+
+Kepada Yth.
+Bagian Akademik Program Studi S-1 Sains Data
+di Tempat
+
+Dengan hormat,
+
+Bersama surat ini, kami menyampaikan transkrip nilai atas nama
+Contoh Mahasiswa (NIM 2500000001) beserta rekap nilai semester
+Gasal 2026/2027 untuk keperluan verifikasi akademik.
+
+Dokumen yang dilampirkan:
+1. nilai.csv      : rekap nilai mata kuliah (data sintetis)
+2. transkrip.pdf  : transkrip nilai (data sintetis)
+
+Dokumen ini bersifat rahasia dan hanya boleh dibuka oleh penerima
+yang berhak. Mohon penerima memeriksa tanda tangan digital pengirim
+sebelum menggunakan isi dokumen ini.
+
+Catatan: seluruh nama, NIM, dan nilai pada dokumen ini adalah data
+sintetis buatan kelompok untuk pengujian tugas UAS Keamanan dan
+Integritas Data. Dokumen ini bukan data mahasiswa yang sebenarnya.
+
+Surabaya, 9 Desember 2026
+Hormat kami,
+
+Kelompok_10
